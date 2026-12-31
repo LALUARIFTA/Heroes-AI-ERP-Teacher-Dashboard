@@ -1,5 +1,7 @@
 # Heroes AI ERP — Teacher Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template frontend dasbor guru yang bisa dibuka tanpa login, backend, atau API key. Dibangun dengan React, TypeScript (TSX), Vite, Tailwind CSS, dan ikon Lucide.
 
 **[Buka demo publik](https://laluarifta.github.io/Heroes-AI-ERP-Teacher-Dashboard/)**
